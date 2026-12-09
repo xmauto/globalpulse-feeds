@@ -1,44 +1,197 @@
 [
-  { "name": "BBC 国际", "category": "world", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
-  { "name": "BBC 英国", "category": "world", "url": "https://feeds.bbci.co.uk/news/uk/rss.xml" },
-  { "name": "Sky News", "category": "world", "url": "https://feeds.skynews.com/feeds/rss/world.xml" },
-  { "name": "卫报 国际", "category": "world", "url": "https://www.theguardian.com/world/rss" },
-  { "name": "DW 德国之声", "category": "world", "url": "https://rss.dw.com/rdf/rss-en-world" },
-  { "name": "NYT 国际", "category": "world", "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml" },
-  { "name": "半岛电视台", "category": "world", "url": "https://www.aljazeera.com/xml/rss/all.xml" },
-  { "name": "WSJ 国际", "category": "world", "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml" },
-  { "name": "NPR 国际", "category": "world", "url": "https://feeds.npr.org/1004/rss.xml" },
-  { "name": "Politico", "category": "world", "url": "https://rss.politico.com/politics-news.xml" },
-  { "name": "Vox", "category": "world", "url": "https://www.vox.com/rss/index.xml" },
-  { "name": "海峡时报", "category": "world", "url": "https://www.straitstimes.com/news/world/rss.xml" },
-  { "name": "CNA 亚洲", "category": "world", "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml" },
-  { "name": "南华早报", "category": "world", "url": "https://www.scmp.com/rss/91/feed" },
-  { "name": "日本时报", "category": "world", "url": "https://www.japantimes.co.jp/feed/" },
-  { "name": "印度时报", "category": "world", "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms" },
-  { "name": "RAND 智库", "category": "world", "url": "https://www.rand.org/news.xml" },
-  { "name": "路透 国际", "category": "world", "url": "https://feeds.reuters.com/reuters/worldNews" },
-  { "name": "美联社", "category": "world", "url": "https://apnews.com/index.xml" },
-  { "name": "CNN 国际", "category": "world", "url": "http://rss.cnn.com/rss/edition_world.rss" },
-  { "name": "每日电讯", "category": "world", "url": "https://www.telegraph.co.uk/world-news/rss.xml" },
-
-  { "name": "BBC 商业", "category": "business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml" },
-  { "name": "经济学人", "category": "business", "url": "https://www.economist.com/latest/rss.xml" },
-  { "name": "WSJ 市场", "category": "business", "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml" },
-  { "name": "CNBC", "category": "business", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html" },
-  { "name": "商业内幕", "category": "business", "url": "https://feeds.businessinsider.com/custom/all" },
-  { "name": "日经亚洲", "category": "business", "url": "https://asia.nikkei.com/rss/feed/nar" },
-  { "name": "麦肯锡 Insights", "category": "business", "url": "https://www.mckinsey.com/insights/rss" },
-  { "name": "卫报 商业", "category": "business", "url": "https://www.theguardian.com/uk/business/rss" },
-  { "name": "FT 国际", "category": "business", "url": "https://www.ft.com/world?format=rss" },
-  { "name": "彭博市场", "category": "business", "url": "https://feeds.bloomberg.com/markets/news.rss" },
-
-  { "name": "TechCrunch", "category": "tech", "url": "https://techcrunch.com/feed/" },
-  { "name": "The Verge", "category": "tech", "url": "https://www.theverge.com/rss/index.xml" },
-  { "name": "Ars Technica", "category": "tech", "url": "https://feeds.arstechnica.com/arstechnica/index" },
-  { "name": "MIT Tech Review", "category": "tech", "url": "https://www.technologyreview.com/feed/" },
-  { "name": "卫报 科技", "category": "tech", "url": "https://www.theguardian.com/uk/technology/rss" },
-
-  { "name": "BBC 科学", "category": "science", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml" },
-  { "name": "Nature", "category": "science", "url": "https://www.nature.com/nature.rss" },
-  { "name": "Science Daily", "category": "science", "url": "https://www.sciencedaily.com/rss/all.xml" }
+  {
+    "name": "BBC 国际",
+    "category": "world",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+    "name": "BBC 英国",
+    "category": "world",
+    "url": "https://feeds.bbci.co.uk/news/uk/rss.xml"
+  },
+  {
+    "name": "Sky News",
+    "category": "world",
+    "url": "https://feeds.skynews.com/feeds/rss/world.xml"
+  },
+  {
+    "name": "DW 德国之声",
+    "category": "world",
+    "url": "https://rss.dw.com/rdf/rss-en-world"
+  },
+  {
+    "name": "NYT 国际",
+    "category": "world",
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+  },
+  {
+    "name": "半岛电视台",
+    "category": "world",
+    "url": "https://www.aljazeera.com/xml/rss/all.xml"
+  },
+  {
+    "name": "WSJ 国际",
+    "category": "world",
+    "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+  },
+  {
+    "name": "NPR 国际",
+    "category": "world",
+    "url": "https://feeds.npr.org/1004/rss.xml"
+  },
+  {
+    "name": "Politico",
+    "category": "world",
+    "url": "https://rss.politico.com/politics-news.xml"
+  },
+  {
+    "name": "Vox",
+    "category": "world",
+    "url": "https://www.vox.com/rss/index.xml"
+  },
+  {
+    "name": "海峡时报",
+    "category": "world",
+    "url": "https://www.straitstimes.com/news/world/rss.xml"
+  },
+  {
+    "name": "CNA 亚洲",
+    "category": "world",
+    "url": "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml"
+  },
+  {
+    "name": "南华早报",
+    "category": "world",
+    "url": "https://www.scmp.com/rss/91/feed"
+  },
+  {
+    "name": "日本时报",
+    "category": "world",
+    "url": "https://www.japantimes.co.jp/feed/"
+  },
+  {
+    "name": "印度时报",
+    "category": "world",
+    "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+  },
+  {
+    "name": "RAND 智库",
+    "category": "world",
+    "url": "https://www.rand.org/news.xml"
+  },
+  {
+    "name": "CNN 国际",
+    "category": "world",
+    "url": "http://rss.cnn.com/rss/edition_world.rss"
+  },
+  {
+    "name": "BBC 商业",
+    "category": "business",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+  },
+  {
+    "name": "经济学人",
+    "category": "business",
+    "url": "https://www.economist.com/latest/rss.xml"
+  },
+  {
+    "name": "WSJ 市场",
+    "category": "business",
+    "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
+  },
+  {
+    "name": "CNBC",
+    "category": "business",
+    "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+  },
+  {
+    "name": "商业内幕",
+    "category": "business",
+    "url": "https://feeds.businessinsider.com/custom/all"
+  },
+  {
+    "name": "日经亚洲",
+    "category": "business",
+    "url": "https://asia.nikkei.com/rss/feed/nar"
+  },
+  {
+    "name": "麦肯锡 Insights",
+    "category": "business",
+    "url": "https://www.mckinsey.com/insights/rss"
+  },
+  {
+    "name": "FT 国际",
+    "category": "business",
+    "url": "https://www.ft.com/world?format=rss"
+  },
+  {
+    "name": "彭博市场",
+    "category": "business",
+    "url": "https://feeds.bloomberg.com/markets/news.rss"
+  },
+  {
+    "name": "TechCrunch",
+    "category": "tech",
+    "url": "https://techcrunch.com/feed/"
+  },
+  {
+    "name": "The Verge",
+    "category": "tech",
+    "url": "https://www.theverge.com/rss/index.xml"
+  },
+  {
+    "name": "Ars Technica",
+    "category": "tech",
+    "url": "https://feeds.arstechnica.com/arstechnica/index"
+  },
+  {
+    "name": "MIT Tech Review",
+    "category": "tech",
+    "url": "https://www.technologyreview.com/feed/"
+  },
+  {
+    "name": "BBC 科学",
+    "category": "science",
+    "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+  },
+  {
+    "name": "Nature",
+    "category": "science",
+    "url": "https://www.nature.com/nature.rss"
+  },
+  {
+    "name": "Science Daily",
+    "category": "science",
+    "url": "https://www.sciencedaily.com/rss/all.xml"
+  },
+  {
+    "name": "独立报",
+    "category": "world",
+    "url": "https://www.independent.co.uk/news/world/rss"
+  },
+  {
+    "name": "Euronews",
+    "category": "world",
+    "url": "https://www.euronews.com/rss?level=theme&name=news"
+  },
+  {
+    "name": "France 24",
+    "category": "world",
+    "url": "https://www.france24.com/en/rss"
+  },
+  {
+    "name": "CBC 国际",
+    "category": "world",
+    "url": "https://www.cbc.ca/webfeed/rss/rss-world"
+  },
+  {
+    "name": "ABC 澳洲",
+    "category": "world",
+    "url": "https://www.abc.net.au/news/feed/51120/rss.xml"
+  },
+  {
+    "name": "MarketWatch",
+    "category": "business",
+    "url": "https://feeds.marketwatch.com/marketwatch/topstories/"
+  }
 ]
