@@ -48,7 +48,7 @@ jobs:
       - name: Purge jsDelivr cache
         if: always()
         run: |
-          for f in out/index.json out/world.json out/business.json out/tech.json out/science.json; do
+          for f in out/index.json out/world.json out/business.json out/tech.json out/science.json out/power.json out/control.json out/ai.json out/movie.json; do
             code=$(curl -s -o /dev/null -w "%{http_code}" "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/${f}")
             echo "purge ${f} -> ${code}"
           done
