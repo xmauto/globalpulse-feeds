@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-09T09:34:52.127Z",
+ "generated": "2026-12-09T11:37:42.875Z",
  "feedsTotal": 48,
- "feedsOk": 48,
+ "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 350,
-  "tech": 157,
+  "business": 349,
+  "tech": 129,
   "science": 115,
   "movie": 30
  },
@@ -18,13 +18,13 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 39
+   "count": 36
   },
   {
    "name": "Sky News",
@@ -257,14 +257,15 @@
   {
    "name": "极客公园",
    "category": "tech",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0,
+   "error": "This operation was aborted"
   },
   {
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 16
+   "count": 18
   },
   {
    "name": "量子位",
