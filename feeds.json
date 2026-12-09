@@ -240,63 +240,48 @@
     "url": "https://www.chinanews.com.cn/rss/culture.xml"
   },
   {
-    "name": "GN·配电 开关柜",
+    "name": "必应·配电 开关柜",
     "category": "power",
-    "url": "https://news.google.com/rss/search?q=%E9%85%8D%E7%94%B5%20%E5%BC%80%E5%85%B3%E6%9F%9C&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    "url": "https://www.bing.com/news/search?q=%E9%85%8D%E7%94%B5%20%E5%BC%80%E5%85%B3%E6%9F%9C&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
   },
   {
-    "name": "GN·变压器 输变电 电网",
+    "name": "必应·变压器 电网 输变电",
     "category": "power",
-    "url": "https://news.google.com/rss/search?q=%E5%8F%98%E5%8E%8B%E5%99%A8%20%E8%BE%93%E5%8F%98%E7%94%B5%20%E7%94%B5%E7%BD%91&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    "url": "https://www.bing.com/news/search?q=%E5%8F%98%E5%8E%8B%E5%99%A8%20%E7%94%B5%E7%BD%91%20%E8%BE%93%E5%8F%98%E7%94%B5&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
   },
   {
-    "name": "GN·电力设备 中标 采购",
-    "category": "power",
-    "url": "https://news.google.com/rss/search?q=%E7%94%B5%E5%8A%9B%E8%AE%BE%E5%A4%87%20%E4%B8%AD%E6%A0%87%20%E9%87%87%E8%B4%AD&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
-  },
-  {
-    "name": "GN·工控 自动化 PLC",
+    "name": "必应·工控 自动化",
     "category": "control",
-    "url": "https://news.google.com/rss/search?q=%E5%B7%A5%E6%8E%A7%20%E8%87%AA%E5%8A%A8%E5%8C%96%20PLC&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    "url": "https://www.bing.com/news/search?q=%E5%B7%A5%E6%8E%A7%20%E8%87%AA%E5%8A%A8%E5%8C%96&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
   },
   {
-    "name": "GN·变频器 伺服 驱动",
+    "name": "必应·变频器 伺服 PLC",
     "category": "control",
-    "url": "https://news.google.com/rss/search?q=%E5%8F%98%E9%A2%91%E5%99%A8%20%E4%BC%BA%E6%9C%8D%20%E9%A9%B1%E5%8A%A8&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    "url": "https://www.bing.com/news/search?q=%E5%8F%98%E9%A2%91%E5%99%A8%20%E4%BC%BA%E6%9C%8D%20PLC&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
   },
   {
-    "name": "GN·工业机器人 产线",
-    "category": "control",
-    "url": "https://news.google.com/rss/search?q=%E5%B7%A5%E4%B8%9A%E6%9C%BA%E5%99%A8%E4%BA%BA%20%E4%BA%A7%E7%BA%BF&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
-  },
-  {
-    "name": "GN·大模型 人工智能",
+    "name": "必应·大模型 人工智能",
     "category": "ai",
-    "url": "https://news.google.com/rss/search?q=%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    "url": "https://www.bing.com/news/search?q=%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
   },
   {
-    "name": "GN·智能体 多模态 算力",
+    "name": "必应·智能体 算力 芯片",
     "category": "ai",
-    "url": "https://news.google.com/rss/search?q=%E6%99%BA%E8%83%BD%E4%BD%93%20%E5%A4%9A%E6%A8%A1%E6%80%81%20%E7%AE%97%E5%8A%9B&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    "url": "https://www.bing.com/news/search?q=%E6%99%BA%E8%83%BD%E4%BD%93%20%E7%AE%97%E5%8A%9B%20%E8%8A%AF%E7%89%87&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
   },
   {
-    "name": "GN·芯片 半导体 前沿科技",
-    "category": "ai",
-    "url": "https://news.google.com/rss/search?q=%E8%8A%AF%E7%89%87%20%E5%8D%8A%E5%AF%BC%E4%BD%93%20%E5%89%8D%E6%B2%BF%E7%A7%91%E6%8A%80&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
-  },
-  {
-    "name": "GN·电视剧 定档 开播",
+    "name": "必应·电视剧 定档 开播",
     "category": "movie",
-    "url": "https://news.google.com/rss/search?q=%E7%94%B5%E8%A7%86%E5%89%A7%20%E5%AE%9A%E6%A1%A3%20%E5%BC%80%E6%92%AD&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    "url": "https://www.bing.com/news/search?q=%E7%94%B5%E8%A7%86%E5%89%A7%20%E5%AE%9A%E6%A1%A3%20%E5%BC%80%E6%92%AD&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
   },
   {
-    "name": "GN·电影 上映 票房",
+    "name": "必应·电影 票房 上映",
     "category": "movie",
-    "url": "https://news.google.com/rss/search?q=%E7%94%B5%E5%BD%B1%20%E4%B8%8A%E6%98%A0%20%E7%A5%A8%E6%88%BF&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    "url": "https://www.bing.com/news/search?q=%E7%94%B5%E5%BD%B1%20%E7%A5%A8%E6%88%BF%20%E4%B8%8A%E6%98%A0&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
   },
   {
-    "name": "GN·动漫 新番 国漫",
+    "name": "必应·动漫 新番 国漫",
     "category": "movie",
-    "url": "https://news.google.com/rss/search?q=%E5%8A%A8%E6%BC%AB%20%E6%96%B0%E7%95%AA%20%E5%9B%BD%E6%BC%AB&hl=zh-CN&gl=CN&ceid=CN:zh-Hans"
+    "url": "https://www.bing.com/news/search?q=%E5%8A%A8%E6%BC%AB%20%E6%96%B0%E7%95%AA%20%E5%9B%BD%E6%BC%AB&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
   }
 ]
