@@ -1,62 +1,18 @@
 {
- "generated": "2026-12-09T00:43:45.907Z",
- "feedsTotal": 60,
- "feedsOk": 60,
+ "generated": "2026-12-09T00:46:26.677Z",
+ "feedsTotal": 57,
+ "feedsOk": 48,
  "counts": {
   "world": 400,
   "business": 348,
   "tech": 158,
   "science": 116,
-  "movie": 30,
-  "power": 0,
-  "control": 0,
-  "ai": 0
+  "movie": 30
  },
- "resolveDebug": [
-  {
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4a3RIejk",
-   "status": 200,
-   "len": 609617,
-   "hasNau": false,
-   "hasGart": false,
-   "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://news.google.com/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><link rel=\"canonical\" href=\"https://news.goog"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5Y0FiZnZ",
-   "status": 200,
-   "len": 608867,
-   "hasNau": false,
-   "hasGart": false,
-   "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://news.google.com/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><link rel=\"canonical\" href=\"https://news.goog"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QWG9oQWF",
-   "status": 200,
-   "len": 609426,
-   "hasNau": false,
-   "hasGart": false,
-   "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://news.google.com/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><link rel=\"canonical\" href=\"https://news.goog"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFRGQ1F",
-   "status": 200,
-   "len": 610667,
-   "hasNau": false,
-   "hasGart": false,
-   "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://news.google.com/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><link rel=\"canonical\" href=\"https://news.goog"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yVVo1eER",
-   "status": 200,
-   "len": 608983,
-   "hasNau": false,
-   "hasGart": false,
-   "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://news.google.com/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><link rel=\"canonical\" href=\"https://news.goog"
-  }
- ],
+ "resolveDebug": [],
  "googleResolved": 0,
- "googleTried": 400,
- "droppedNoLink": 480,
+ "googleTried": 0,
+ "droppedNoLink": 0,
  "feeds": [
   {
    "name": "BBC 国际",
@@ -347,76 +303,67 @@
    "count": 30
   },
   {
-   "name": "GN·配电 开关柜",
+   "name": "必应·配电 开关柜",
    "category": "power",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "非 RSS 内容"
   },
   {
-   "name": "GN·变压器 输变电 电网",
+   "name": "必应·变压器 电网 输变电",
    "category": "power",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "非 RSS 内容"
   },
   {
-   "name": "GN·电力设备 中标 采购",
-   "category": "power",
-   "ok": true,
-   "count": 40
-  },
-  {
-   "name": "GN·工控 自动化 PLC",
+   "name": "必应·工控 自动化",
    "category": "control",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "非 RSS 内容"
   },
   {
-   "name": "GN·变频器 伺服 驱动",
+   "name": "必应·变频器 伺服 PLC",
    "category": "control",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "非 RSS 内容"
   },
   {
-   "name": "GN·工业机器人 产线",
-   "category": "control",
-   "ok": true,
-   "count": 40
-  },
-  {
-   "name": "GN·大模型 人工智能",
+   "name": "必应·大模型 人工智能",
    "category": "ai",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "非 RSS 内容"
   },
   {
-   "name": "GN·智能体 多模态 算力",
+   "name": "必应·智能体 算力 芯片",
    "category": "ai",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "非 RSS 内容"
   },
   {
-   "name": "GN·芯片 半导体 前沿科技",
-   "category": "ai",
-   "ok": true,
-   "count": 40
-  },
-  {
-   "name": "GN·电视剧 定档 开播",
+   "name": "必应·电视剧 定档 开播",
    "category": "movie",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "非 RSS 内容"
   },
   {
-   "name": "GN·电影 上映 票房",
+   "name": "必应·电影 票房 上映",
    "category": "movie",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "非 RSS 内容"
   },
   {
-   "name": "GN·动漫 新番 国漫",
+   "name": "必应·动漫 新番 国漫",
    "category": "movie",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "非 RSS 内容"
   }
  ]
 }
