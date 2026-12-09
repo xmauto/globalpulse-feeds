@@ -1,27 +1,25 @@
 {
- "generated": "2026-12-08T23:53:20.532Z",
+ "generated": "2026-12-09T00:04:12.806Z",
  "feedsTotal": 39,
- "feedsOk": 14,
+ "feedsOk": 33,
  "counts": {
-  "world": 90,
-  "business": 85,
+  "world": 400,
+  "business": 268,
   "tech": 60,
-  "science": 80
+  "science": 116
  },
  "feeds": [
   {
    "name": "BBC 国际",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 31
   },
   {
    "name": "BBC 英国",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 29
   },
   {
    "name": "Sky News",
@@ -34,28 +32,25 @@
    "category": "world",
    "ok": false,
    "count": 0,
-   "error": "fetch failed"
+   "error": "HTTP 403"
   },
   {
    "name": "DW 德国之声",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 12
   },
   {
    "name": "NYT 国际",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "半岛电视台",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "WSJ 国际",
@@ -78,44 +73,38 @@
   {
    "name": "Vox",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "海峡时报",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "CNA 亚洲",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "南华早报",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "日本时报",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 30
   },
   {
    "name": "印度时报",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "RAND 智库",
@@ -140,9 +129,8 @@
   {
    "name": "CNN 国际",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 29
   },
   {
    "name": "每日电讯",
@@ -154,16 +142,14 @@
   {
    "name": "BBC 商业",
    "category": "business",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "经济学人",
    "category": "business",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "WSJ 市场",
@@ -180,16 +166,14 @@
   {
    "name": "商业内幕",
    "category": "business",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "日经亚洲",
    "category": "business",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "麦肯锡 Insights",
@@ -202,21 +186,19 @@
    "category": "business",
    "ok": false,
    "count": 0,
-   "error": "fetch failed"
+   "error": "HTTP 403"
   },
   {
    "name": "FT 国际",
    "category": "business",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 25
   },
   {
    "name": "彭博市场",
    "category": "business",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "TechCrunch",
@@ -247,14 +229,13 @@
    "category": "tech",
    "ok": false,
    "count": 0,
-   "error": "fetch failed"
+   "error": "HTTP 403"
   },
   {
    "name": "BBC 科学",
    "category": "science",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "Nature",
