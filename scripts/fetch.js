@@ -108,6 +108,7 @@ async function fetchFeed(feed) {
 }
 
 /* 把 news.google.com 跳转解析成媒体原文：抓文章页，从 data-n-au 或首个外部链接提取 */
+const resolveDebug = [];
 async function resolveGoogleLink(url) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), RESOLVE_TIMEOUT);
@@ -117,8 +118,18 @@ async function resolveGoogleLink(url) {
       redirect: 'follow',
       headers: { 'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml', 'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8' },
     });
-    if (!res.ok) return '';
+    if (!res.ok) {
+      if (resolveDebug.length < 5) resolveDebug.push({ url: url.slice(0, 60), status: res.status, note: 'not ok' });
+      return '';
+    }
     const html = await res.text();
+    if (resolveDebug.length < 5 && !/data-n-au/.test(html)) {
+      resolveDebug.push({
+        url: url.slice(0, 60), status: res.status, len: html.length,
+        hasNau: /data-n-au/.test(html), hasGart: /garturlres/.test(html),
+        head: html.replace(/\s+/g, ' ').slice(0, 220),
+      });
+    }
     let m = /data-n-au="([^"]+)"/.exec(html);
     if (!m) m = /<a[^>]+href="(https?:\/\/(?!news\.google|www\.google|accounts\.google|policies\.google|support\.google|myaccount\.google)[^"]+)"/i.exec(html);
     if (!m) m = /\["garturlres","((?:[^"\\]|\\.)+)"/.exec(html);
@@ -185,7 +196,7 @@ function normKey(s) {
     const seen = new Set();
     const list = byCat[cat].filter(it => {
       it.link = cleanLink(it.link);
-      if (!it.link) { dropped++; return false; }          // 仍是谷歌跳转/搜索页 → 丢弃
+      if (!it.link || /news\.google\.com/i.test(it.link)) { dropped++; return false; }  // 仍是谷歌跳转/搜索页 → 丢弃
       const k = normKey(it.link) || normKey(it.title);
       if (seen.has(k)) return false;
       seen.add(k);
@@ -205,6 +216,7 @@ function normKey(s) {
     feedsTotal: feeds.length,
     feedsOk: okCount,
     counts,
+    resolveDebug,
     googleResolved: rs.ok,
     googleTried: rs.total,
     droppedNoLink: dropped,
