@@ -1,20 +1,62 @@
 {
- "generated": "2026-12-09T00:40:55.678Z",
+ "generated": "2026-12-09T00:43:45.907Z",
  "feedsTotal": 60,
- "feedsOk": 59,
+ "feedsOk": 60,
  "counts": {
   "world": 400,
   "business": 348,
-  "tech": 128,
+  "tech": 158,
   "science": 116,
-  "movie": 150,
-  "power": 119,
-  "control": 119,
-  "ai": 120
+  "movie": 30,
+  "power": 0,
+  "control": 0,
+  "ai": 0
  },
+ "resolveDebug": [
+  {
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4a3RIejk",
+   "status": 200,
+   "len": 609617,
+   "hasNau": false,
+   "hasGart": false,
+   "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://news.google.com/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><link rel=\"canonical\" href=\"https://news.goog"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5Y0FiZnZ",
+   "status": 200,
+   "len": 608867,
+   "hasNau": false,
+   "hasGart": false,
+   "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://news.google.com/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><link rel=\"canonical\" href=\"https://news.goog"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QWG9oQWF",
+   "status": 200,
+   "len": 609426,
+   "hasNau": false,
+   "hasGart": false,
+   "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://news.google.com/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><link rel=\"canonical\" href=\"https://news.goog"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFRGQ1F",
+   "status": 200,
+   "len": 610667,
+   "hasNau": false,
+   "hasGart": false,
+   "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://news.google.com/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><link rel=\"canonical\" href=\"https://news.goog"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yVVo1eER",
+   "status": 200,
+   "len": 608983,
+   "hasNau": false,
+   "hasGart": false,
+   "head": "<!doctype html><html lang=\"en-US\" dir=\"ltr\"><head><base href=\"https://news.google.com/\"><link rel=\"preconnect\" href=\"//www.gstatic.com\"><meta name=\"referrer\" content=\"origin\"><link rel=\"canonical\" href=\"https://news.goog"
+  }
+ ],
  "googleResolved": 0,
  "googleTried": 400,
- "droppedNoLink": 0,
+ "droppedNoLink": 480,
  "feeds": [
   {
    "name": "BBC 国际",
@@ -259,9 +301,8 @@
   {
    "name": "极客公园",
    "category": "tech",
-   "ok": false,
-   "count": 0,
-   "error": "This operation was aborted"
+   "ok": true,
+   "count": 30
   },
   {
    "name": "钛媒体",
