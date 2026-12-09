@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T05:01:14.273Z",
+ "generated": "2026-12-09T07:11:31.606Z",
  "feedsTotal": 48,
- "feedsOk": 46,
+ "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 348,
-  "tech": 128,
-  "science": 116,
+  "business": 350,
+  "tech": 129,
+  "science": 115,
   "movie": 30
  },
  "resolveDebug": [],
@@ -89,9 +89,8 @@
   {
    "name": "南华早报",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "日本时报",
@@ -266,7 +265,7 @@
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "name": "量子位",
