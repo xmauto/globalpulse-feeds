@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-09T00:46:26.677Z",
- "feedsTotal": 57,
- "feedsOk": 48,
+ "generated": "2026-12-09T00:49:01.756Z",
+ "feedsTotal": 48,
+ "feedsOk": 47,
  "counts": {
   "world": 400,
   "business": 348,
@@ -221,8 +221,9 @@
   {
    "name": "Euronews",
    "category": "world",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 406"
   },
   {
    "name": "France 24",
@@ -301,69 +302,6 @@
    "category": "movie",
    "ok": true,
    "count": 30
-  },
-  {
-   "name": "必应·配电 开关柜",
-   "category": "power",
-   "ok": false,
-   "count": 0,
-   "error": "非 RSS 内容"
-  },
-  {
-   "name": "必应·变压器 电网 输变电",
-   "category": "power",
-   "ok": false,
-   "count": 0,
-   "error": "非 RSS 内容"
-  },
-  {
-   "name": "必应·工控 自动化",
-   "category": "control",
-   "ok": false,
-   "count": 0,
-   "error": "非 RSS 内容"
-  },
-  {
-   "name": "必应·变频器 伺服 PLC",
-   "category": "control",
-   "ok": false,
-   "count": 0,
-   "error": "非 RSS 内容"
-  },
-  {
-   "name": "必应·大模型 人工智能",
-   "category": "ai",
-   "ok": false,
-   "count": 0,
-   "error": "非 RSS 内容"
-  },
-  {
-   "name": "必应·智能体 算力 芯片",
-   "category": "ai",
-   "ok": false,
-   "count": 0,
-   "error": "非 RSS 内容"
-  },
-  {
-   "name": "必应·电视剧 定档 开播",
-   "category": "movie",
-   "ok": false,
-   "count": 0,
-   "error": "非 RSS 内容"
-  },
-  {
-   "name": "必应·电影 票房 上映",
-   "category": "movie",
-   "ok": false,
-   "count": 0,
-   "error": "非 RSS 内容"
-  },
-  {
-   "name": "必应·动漫 新番 国漫",
-   "category": "movie",
-   "ok": false,
-   "count": 0,
-   "error": "非 RSS 内容"
   }
  ]
 }
