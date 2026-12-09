@@ -238,50 +238,5 @@
     "name": "中新网文化",
     "category": "movie",
     "url": "https://www.chinanews.com.cn/rss/culture.xml"
-  },
-  {
-    "name": "必应·配电 开关柜",
-    "category": "power",
-    "url": "https://www.bing.com/news/search?q=%E9%85%8D%E7%94%B5%20%E5%BC%80%E5%85%B3%E6%9F%9C&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
-  },
-  {
-    "name": "必应·变压器 电网 输变电",
-    "category": "power",
-    "url": "https://www.bing.com/news/search?q=%E5%8F%98%E5%8E%8B%E5%99%A8%20%E7%94%B5%E7%BD%91%20%E8%BE%93%E5%8F%98%E7%94%B5&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
-  },
-  {
-    "name": "必应·工控 自动化",
-    "category": "control",
-    "url": "https://www.bing.com/news/search?q=%E5%B7%A5%E6%8E%A7%20%E8%87%AA%E5%8A%A8%E5%8C%96&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
-  },
-  {
-    "name": "必应·变频器 伺服 PLC",
-    "category": "control",
-    "url": "https://www.bing.com/news/search?q=%E5%8F%98%E9%A2%91%E5%99%A8%20%E4%BC%BA%E6%9C%8D%20PLC&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
-  },
-  {
-    "name": "必应·大模型 人工智能",
-    "category": "ai",
-    "url": "https://www.bing.com/news/search?q=%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
-  },
-  {
-    "name": "必应·智能体 算力 芯片",
-    "category": "ai",
-    "url": "https://www.bing.com/news/search?q=%E6%99%BA%E8%83%BD%E4%BD%93%20%E7%AE%97%E5%8A%9B%20%E8%8A%AF%E7%89%87&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
-  },
-  {
-    "name": "必应·电视剧 定档 开播",
-    "category": "movie",
-    "url": "https://www.bing.com/news/search?q=%E7%94%B5%E8%A7%86%E5%89%A7%20%E5%AE%9A%E6%A1%A3%20%E5%BC%80%E6%92%AD&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
-  },
-  {
-    "name": "必应·电影 票房 上映",
-    "category": "movie",
-    "url": "https://www.bing.com/news/search?q=%E7%94%B5%E5%BD%B1%20%E7%A5%A8%E6%88%BF%20%E4%B8%8A%E6%98%A0&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
-  },
-  {
-    "name": "必应·动漫 新番 国漫",
-    "category": "movie",
-    "url": "https://www.bing.com/news/search?q=%E5%8A%A8%E6%BC%AB%20%E6%96%B0%E7%95%AA%20%E5%9B%BD%E6%BC%AB&format=RSS&setlang=zh-CN&cc=CN&mkt=zh-CN"
   }
 ]
