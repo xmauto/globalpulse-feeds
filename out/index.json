@@ -1,13 +1,20 @@
 {
- "generated": "2026-12-09T00:14:35.413Z",
- "feedsTotal": 39,
- "feedsOk": 38,
+ "generated": "2026-12-09T00:40:55.678Z",
+ "feedsTotal": 60,
+ "feedsOk": 59,
  "counts": {
   "world": 400,
-  "business": 278,
-  "tech": 60,
-  "science": 116
+  "business": 348,
+  "tech": 128,
+  "science": 116,
+  "movie": 150,
+  "power": 119,
+  "control": 119,
+  "ai": 120
  },
+ "googleResolved": 0,
+ "googleTried": 400,
+ "droppedNoLink": 0,
  "feeds": [
   {
    "name": "BBC 国际",
@@ -19,7 +26,7 @@
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "name": "Sky News",
@@ -228,9 +235,8 @@
   {
    "name": "CBC 国际",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "This operation was aborted"
+   "ok": true,
+   "count": 20
   },
   {
    "name": "ABC 澳洲",
@@ -243,6 +249,133 @@
    "category": "business",
    "ok": true,
    "count": 10
+  },
+  {
+   "name": "爱范儿",
+   "category": "tech",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "极客公园",
+   "category": "tech",
+   "ok": false,
+   "count": 0,
+   "error": "This operation was aborted"
+  },
+  {
+   "name": "钛媒体",
+   "category": "tech",
+   "ok": true,
+   "count": 17
+  },
+  {
+   "name": "量子位",
+   "category": "tech",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "InfoQ 中文",
+   "category": "tech",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "中国工控网",
+   "category": "tech",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "华尔街见闻",
+   "category": "business",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "中新网财经",
+   "category": "business",
+   "ok": true,
+   "count": 30
+  },
+  {
+   "name": "中新网文化",
+   "category": "movie",
+   "ok": true,
+   "count": 30
+  },
+  {
+   "name": "GN·配电 开关柜",
+   "category": "power",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "GN·变压器 输变电 电网",
+   "category": "power",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "GN·电力设备 中标 采购",
+   "category": "power",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "GN·工控 自动化 PLC",
+   "category": "control",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "GN·变频器 伺服 驱动",
+   "category": "control",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "GN·工业机器人 产线",
+   "category": "control",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "GN·大模型 人工智能",
+   "category": "ai",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "GN·智能体 多模态 算力",
+   "category": "ai",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "GN·芯片 半导体 前沿科技",
+   "category": "ai",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "GN·电视剧 定档 开播",
+   "category": "movie",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "GN·电影 上映 票房",
+   "category": "movie",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "GN·动漫 新番 国漫",
+   "category": "movie",
+   "ok": true,
+   "count": 40
   }
  ]
 }
