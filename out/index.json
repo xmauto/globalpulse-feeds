@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-09T03:02:10.527Z",
+ "generated": "2026-12-09T05:01:14.273Z",
  "feedsTotal": 48,
- "feedsOk": 47,
+ "feedsOk": 46,
  "counts": {
   "world": 400,
   "business": 348,
@@ -24,7 +24,7 @@
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "name": "Sky News",
@@ -36,7 +36,7 @@
    "name": "DW 德国之声",
    "category": "world",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "name": "NYT 国际",
@@ -89,8 +89,9 @@
   {
    "name": "南华早报",
    "category": "world",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 429"
   },
   {
    "name": "日本时报",
