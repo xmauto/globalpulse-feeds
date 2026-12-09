@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-09T00:04:12.806Z",
+ "generated": "2026-12-09T00:14:35.413Z",
  "feedsTotal": 39,
- "feedsOk": 33,
+ "feedsOk": 38,
  "counts": {
   "world": 400,
-  "business": 268,
+  "business": 278,
   "tech": 60,
   "science": 116
  },
@@ -26,13 +26,6 @@
    "category": "world",
    "ok": true,
    "count": 10
-  },
-  {
-   "name": "卫报 国际",
-   "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
   },
   {
    "name": "DW 德国之声",
@@ -113,31 +106,10 @@
    "count": 20
   },
   {
-   "name": "路透 国际",
-   "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
-  },
-  {
-   "name": "美联社",
-   "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
-  },
-  {
    "name": "CNN 国际",
    "category": "world",
    "ok": true,
    "count": 29
-  },
-  {
-   "name": "每日电讯",
-   "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
   },
   {
    "name": "BBC 商业",
@@ -182,13 +154,6 @@
    "count": 40
   },
   {
-   "name": "卫报 商业",
-   "category": "business",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
-  },
-  {
    "name": "FT 国际",
    "category": "business",
    "ok": true,
@@ -225,13 +190,6 @@
    "count": 10
   },
   {
-   "name": "卫报 科技",
-   "category": "tech",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
-  },
-  {
    "name": "BBC 科学",
    "category": "science",
    "ok": true,
@@ -248,6 +206,43 @@
    "category": "science",
    "ok": true,
    "count": 40
+  },
+  {
+   "name": "独立报",
+   "category": "world",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "Euronews",
+   "category": "world",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "France 24",
+   "category": "world",
+   "ok": true,
+   "count": 24
+  },
+  {
+   "name": "CBC 国际",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "This operation was aborted"
+  },
+  {
+   "name": "ABC 澳洲",
+   "category": "world",
+   "ok": true,
+   "count": 25
+  },
+  {
+   "name": "MarketWatch",
+   "category": "business",
+   "ok": true,
+   "count": 10
   }
  ]
 }
