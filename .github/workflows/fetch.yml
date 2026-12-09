@@ -1,0 +1,54 @@
+name: fetch-feeds
+
+on:
+  schedule:
+    # 每 30 分钟抓一次（GitHub 定时任务在高负载时可能延迟几分钟）
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'feeds.json'
+      - '.github/workflows/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-feeds
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch RSS
+        run: node scripts/fetch.js
+
+      - name: Commit
+        run: |
+          git config user.name "globalpulse-bot"
+          git config user.email "globalpulse-bot@users.noreply.github.com"
+          git add out
+          if git diff --staged --quiet; then
+            echo "no change"
+          else
+            git commit -m "feeds: $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
+
+      - name: Purge jsDelivr cache
+        if: always()
+        run: |
+          for f in out/index.json out/world.json out/business.json out/tech.json out/science.json; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/${f}")
+            echo "purge ${f} -> ${code}"
+          done

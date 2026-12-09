@@ -1,0 +1,272 @@
+{
+ "generated": "2026-12-08T23:53:20.532Z",
+ "feedsTotal": 39,
+ "feedsOk": 14,
+ "counts": {
+  "world": 90,
+  "business": 85,
+  "tech": 60,
+  "science": 80
+ },
+ "feeds": [
+  {
+   "name": "BBC 国际",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "BBC 英国",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "Sky News",
+   "category": "world",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "卫报 国际",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "DW 德国之声",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "NYT 国际",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "半岛电视台",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "WSJ 国际",
+   "category": "world",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "NPR 国际",
+   "category": "world",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "Politico",
+   "category": "world",
+   "ok": true,
+   "count": 30
+  },
+  {
+   "name": "Vox",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "海峡时报",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "CNA 亚洲",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "南华早报",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "日本时报",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "印度时报",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "RAND 智库",
+   "category": "world",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "路透 国际",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "美联社",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "CNN 国际",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "每日电讯",
+   "category": "world",
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "BBC 商业",
+   "category": "business",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "经济学人",
+   "category": "business",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "WSJ 市场",
+   "category": "business",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "CNBC",
+   "category": "business",
+   "ok": true,
+   "count": 30
+  },
+  {
+   "name": "商业内幕",
+   "category": "business",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "日经亚洲",
+   "category": "business",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "麦肯锡 Insights",
+   "category": "business",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "卫报 商业",
+   "category": "business",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "FT 国际",
+   "category": "business",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "彭博市场",
+   "category": "business",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "TechCrunch",
+   "category": "tech",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "The Verge",
+   "category": "tech",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "Ars Technica",
+   "category": "tech",
+   "ok": true,
+   "count": 20
+  },
+  {
+   "name": "MIT Tech Review",
+   "category": "tech",
+   "ok": true,
+   "count": 10
+  },
+  {
+   "name": "卫报 科技",
+   "category": "tech",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "BBC 科学",
+   "category": "science",
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
+  },
+  {
+   "name": "Nature",
+   "category": "science",
+   "ok": true,
+   "count": 40
+  },
+  {
+   "name": "Science Daily",
+   "category": "science",
+   "ok": true,
+   "count": 40
+  }
+ ]
+}
