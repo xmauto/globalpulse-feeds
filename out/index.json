@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-10T00:35:51.082Z",
+ "generated": "2026-12-10T02:50:41.377Z",
  "feedsTotal": 48,
- "feedsOk": 48,
+ "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 349,
-  "tech": 158,
+  "business": 309,
+  "tech": 159,
   "science": 113,
   "movie": 30
  },
@@ -24,7 +24,7 @@
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "name": "Sky News",
@@ -264,7 +264,7 @@
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "name": "量子位",
@@ -287,8 +287,9 @@
   {
    "name": "华尔街见闻",
    "category": "business",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "This operation was aborted"
   },
   {
    "name": "中新网财经",
