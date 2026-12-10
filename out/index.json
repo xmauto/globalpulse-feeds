@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-10T06:44:40.344Z",
+ "generated": "2026-12-10T09:07:56.868Z",
  "feedsTotal": 48,
- "feedsOk": 48,
+ "feedsOk": 46,
  "counts": {
   "world": 400,
   "business": 348,
-  "tech": 157,
+  "tech": 126,
   "science": 113,
   "movie": 30
  },
@@ -24,13 +24,13 @@
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 33
+   "count": 36
   },
   {
    "name": "Sky News",
    "category": "world",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "name": "DW 德国之声",
@@ -257,8 +257,9 @@
   {
    "name": "极客公园",
    "category": "tech",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0,
+   "error": "This operation was aborted"
   },
   {
    "name": "钛媒体",
@@ -281,8 +282,9 @@
   {
    "name": "中国工控网",
    "category": "tech",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
   },
   {
    "name": "华尔街见闻",
