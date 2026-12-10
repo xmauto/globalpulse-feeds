@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-10T20:24:05.360Z",
+ "generated": "2026-12-10T21:48:46.853Z",
  "feedsTotal": 48,
- "feedsOk": 48,
+ "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 347,
+  "business": 348,
   "tech": 160,
   "science": 113,
   "movie": 30
@@ -227,8 +227,9 @@
   {
    "name": "France 24",
    "category": "world",
-   "ok": true,
-   "count": 24
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "CBC 国际",
