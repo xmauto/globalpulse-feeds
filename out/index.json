@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-09T23:06:59.433Z",
+ "generated": "2026-12-10T00:35:51.082Z",
  "feedsTotal": 48,
  "feedsOk": 48,
  "counts": {
   "world": 400,
   "business": 349,
   "tech": 158,
-  "science": 115,
+  "science": 113,
   "movie": 30
  },
  "resolveDebug": [],
