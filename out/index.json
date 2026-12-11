@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T10:37:59.963Z",
+ "generated": "2026-12-11T12:20:35.394Z",
  "feedsTotal": 48,
- "feedsOk": 48,
+ "feedsOk": 46,
  "counts": {
   "world": 400,
   "business": 348,
-  "tech": 158,
+  "tech": 128,
   "science": 113,
   "movie": 30
  },
@@ -18,7 +18,7 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 32
+   "count": 24
   },
   {
    "name": "BBC 英国",
@@ -221,8 +221,9 @@
   {
    "name": "Euronews",
    "category": "world",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 406"
   },
   {
    "name": "France 24",
@@ -257,8 +258,9 @@
   {
    "name": "极客公园",
    "category": "tech",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0,
+   "error": "This operation was aborted"
   },
   {
    "name": "钛媒体",
