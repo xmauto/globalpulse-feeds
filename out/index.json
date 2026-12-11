@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T12:20:35.394Z",
+ "generated": "2026-12-11T14:14:21.955Z",
  "feedsTotal": 48,
- "feedsOk": 46,
+ "feedsOk": 45,
  "counts": {
   "world": 400,
   "business": 348,
-  "tech": 128,
+  "tech": 140,
   "science": 113,
   "movie": 30
  },
@@ -24,7 +24,7 @@
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 24
+   "count": 28
   },
   {
    "name": "Sky News",
@@ -36,7 +36,7 @@
    "name": "DW 德国之声",
    "category": "world",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "name": "NYT 国际",
@@ -221,15 +221,15 @@
   {
    "name": "Euronews",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 406"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "France 24",
    "category": "world",
-   "ok": true,
-   "count": 24
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "CBC 国际",
@@ -258,15 +258,15 @@
   {
    "name": "极客公园",
    "category": "tech",
-   "ok": false,
-   "count": 0,
-   "error": "This operation was aborted"
+   "ok": true,
+   "count": 30
   },
   {
    "name": "钛媒体",
    "category": "tech",
-   "ok": true,
-   "count": 17
+   "ok": false,
+   "count": 0,
+   "error": "This operation was aborted"
   },
   {
    "name": "量子位",
@@ -283,8 +283,9 @@
   {
    "name": "中国工控网",
    "category": "tech",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "This operation was aborted"
   },
   {
    "name": "华尔街见闻",
