@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T08:54:13.745Z",
+ "generated": "2026-12-11T10:37:59.963Z",
  "feedsTotal": 48,
- "feedsOk": 46,
+ "feedsOk": 48,
  "counts": {
   "world": 400,
-  "business": 338,
-  "tech": 128,
+  "business": 348,
+  "tech": 158,
   "science": 113,
   "movie": 30
  },
@@ -18,7 +18,7 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "name": "BBC 英国",
@@ -36,7 +36,7 @@
    "name": "DW 德国之声",
    "category": "world",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "name": "NYT 国际",
@@ -245,9 +245,8 @@
   {
    "name": "MarketWatch",
    "category": "business",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 400"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "爱范儿",
@@ -258,9 +257,8 @@
   {
    "name": "极客公园",
    "category": "tech",
-   "ok": false,
-   "count": 0,
-   "error": "This operation was aborted"
+   "ok": true,
+   "count": 30
   },
   {
    "name": "钛媒体",
