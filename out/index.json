@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T18:47:51.902Z",
+ "generated": "2026-12-11T20:22:48.805Z",
  "feedsTotal": 48,
- "feedsOk": 46,
+ "feedsOk": 48,
  "counts": {
   "world": 400,
   "business": 346,
-  "tech": 127,
+  "tech": 157,
   "science": 114,
   "movie": 30
  },
@@ -221,9 +221,8 @@
   {
    "name": "Euronews",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 406"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "France 24",
@@ -258,9 +257,8 @@
   {
    "name": "极客公园",
    "category": "tech",
-   "ok": false,
-   "count": 0,
-   "error": "This operation was aborted"
+   "ok": true,
+   "count": 30
   },
   {
    "name": "钛媒体",
