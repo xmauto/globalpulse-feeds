@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-11T20:22:48.805Z",
+ "generated": "2026-12-11T21:36:44.390Z",
  "feedsTotal": 48,
  "feedsOk": 48,
  "counts": {
   "world": 400,
-  "business": 346,
+  "business": 345,
   "tech": 157,
   "science": 114,
   "movie": 30
@@ -24,7 +24,7 @@
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "name": "Sky News",
