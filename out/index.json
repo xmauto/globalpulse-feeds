@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T04:35:30.475Z",
+ "generated": "2026-12-11T06:33:11.864Z",
  "feedsTotal": 48,
- "feedsOk": 48,
+ "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 347,
-  "tech": 159,
+  "business": 349,
+  "tech": 129,
   "science": 113,
   "movie": 30
  },
@@ -18,7 +18,7 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 36
+   "count": 31
   },
   {
    "name": "BBC 英国",
@@ -257,8 +257,9 @@
   {
    "name": "极客公园",
    "category": "tech",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0,
+   "error": "This operation was aborted"
   },
   {
    "name": "钛媒体",
