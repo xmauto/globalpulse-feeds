@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-12T18:21:55.122Z",
+ "generated": "2026-12-12T19:47:57.774Z",
  "feedsTotal": 48,
- "feedsOk": 48,
+ "feedsOk": 46,
  "counts": {
   "world": 400,
-  "business": 346,
-  "tech": 159,
+  "business": 336,
+  "tech": 129,
   "science": 114,
   "movie": 30
  },
@@ -18,13 +18,13 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "name": "Sky News",
@@ -216,7 +216,7 @@
    "name": "独立报",
    "category": "world",
    "ok": true,
-   "count": 30
+   "count": 27
   },
   {
    "name": "Euronews",
@@ -245,8 +245,9 @@
   {
    "name": "MarketWatch",
    "category": "business",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 400"
   },
   {
    "name": "爱范儿",
@@ -257,8 +258,9 @@
   {
    "name": "极客公园",
    "category": "tech",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0,
+   "error": "This operation was aborted"
   },
   {
    "name": "钛媒体",
