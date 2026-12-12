@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-12T20:56:18.237Z",
+ "generated": "2026-12-12T22:04:37.814Z",
  "feedsTotal": 48,
  "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 336,
+  "business": 346,
   "tech": 159,
   "science": 114,
   "movie": 30
@@ -24,7 +24,7 @@
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "name": "Sky News",
@@ -216,13 +216,14 @@
    "name": "独立报",
    "category": "world",
    "ok": true,
-   "count": 29
+   "count": 27
   },
   {
    "name": "Euronews",
    "category": "world",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 406"
   },
   {
    "name": "France 24",
@@ -245,9 +246,8 @@
   {
    "name": "MarketWatch",
    "category": "business",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 400"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "爱范儿",
