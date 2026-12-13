@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T11:48:17.208Z",
+ "generated": "2026-12-13T13:05:51.542Z",
  "feedsTotal": 48,
  "feedsOk": 47,
  "counts": {
@@ -24,7 +24,7 @@
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 23
+   "count": 25
   },
   {
    "name": "Sky News",
@@ -216,7 +216,7 @@
    "name": "独立报",
    "category": "world",
    "ok": true,
-   "count": 33
+   "count": 31
   },
   {
    "name": "Euronews",
@@ -259,7 +259,7 @@
    "category": "tech",
    "ok": false,
    "count": 0,
-   "error": "fetch failed"
+   "error": "This operation was aborted"
   },
   {
    "name": "钛媒体",
