@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-13T08:59:02.934Z",
+ "generated": "2026-12-13T10:28:58.385Z",
  "feedsTotal": 48,
- "feedsOk": 47,
+ "feedsOk": 48,
  "counts": {
   "world": 400,
   "business": 346,
-  "tech": 158,
+  "tech": 157,
   "science": 114,
   "movie": 30
  },
@@ -216,14 +216,13 @@
    "name": "独立报",
    "category": "world",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "name": "Euronews",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 406"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "France 24",
@@ -265,7 +264,7 @@
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "name": "量子位",
