@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T18:58:27.368Z",
+ "generated": "2026-12-14T20:20:38.215Z",
  "feedsTotal": 48,
- "feedsOk": 48,
+ "feedsOk": 47,
  "counts": {
   "world": 400,
   "business": 346,
   "tech": 158,
-  "science": 112,
+  "science": 110,
   "movie": 30
  },
  "resolveDebug": [],
@@ -18,7 +18,7 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "name": "BBC 英国",
@@ -227,8 +227,9 @@
   {
    "name": "France 24",
    "category": "world",
-   "ok": true,
-   "count": 24
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "CBC 国际",
