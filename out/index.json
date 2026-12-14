@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-13T23:01:09.909Z",
+ "generated": "2026-12-14T00:25:27.860Z",
  "feedsTotal": 48,
- "feedsOk": 47,
+ "feedsOk": 46,
  "counts": {
   "world": 400,
   "business": 346,
@@ -216,7 +216,7 @@
    "name": "独立报",
    "category": "world",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "name": "Euronews",
@@ -227,8 +227,9 @@
   {
    "name": "France 24",
    "category": "world",
-   "ok": true,
-   "count": 24
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "CBC 国际",
