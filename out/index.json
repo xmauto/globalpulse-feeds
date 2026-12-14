@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-14T21:36:09.882Z",
+ "generated": "2026-12-14T23:14:24.434Z",
  "feedsTotal": 48,
  "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 346,
+  "business": 316,
   "tech": 158,
   "science": 110,
   "movie": 30
@@ -24,7 +24,7 @@
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "name": "Sky News",
@@ -137,8 +137,9 @@
   {
    "name": "CNBC",
    "category": "business",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "商业内幕",
@@ -227,9 +228,8 @@
   {
    "name": "France 24",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 24
   },
   {
    "name": "CBC 国际",
