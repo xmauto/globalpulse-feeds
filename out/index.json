@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-14T23:14:24.434Z",
+ "generated": "2026-12-15T00:41:17.473Z",
  "feedsTotal": 48,
  "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 316,
-  "tech": 158,
+  "business": 346,
+  "tech": 129,
   "science": 110,
   "movie": 30
  },
@@ -18,7 +18,7 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "name": "BBC 英国",
@@ -137,9 +137,8 @@
   {
    "name": "CNBC",
    "category": "business",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 403"
+   "ok": true,
+   "count": 30
   },
   {
    "name": "商业内幕",
@@ -258,14 +257,15 @@
   {
    "name": "极客公园",
    "category": "tech",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0,
+   "error": "This operation was aborted"
   },
   {
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "name": "量子位",
