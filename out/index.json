@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T03:37:00.182Z",
+ "generated": "2026-12-16T04:39:56.907Z",
  "feedsTotal": 48,
- "feedsOk": 47,
+ "feedsOk": 45,
  "counts": {
   "world": 400,
   "business": 345,
-  "tech": 129,
+  "tech": 91,
   "science": 110,
   "movie": 30
  },
@@ -251,8 +251,9 @@
   {
    "name": "爱范儿",
    "category": "tech",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 500"
   },
   {
    "name": "极客公园",
@@ -264,8 +265,9 @@
   {
    "name": "钛媒体",
    "category": "tech",
-   "ok": true,
-   "count": 18
+   "ok": false,
+   "count": 0,
+   "error": "This operation was aborted"
   },
   {
    "name": "量子位",
