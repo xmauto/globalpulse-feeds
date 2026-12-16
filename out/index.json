@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-15T23:46:07.903Z",
+ "generated": "2026-12-16T00:59:21.475Z",
  "feedsTotal": 48,
  "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 346,
+  "business": 345,
   "tech": 128,
   "science": 110,
   "movie": 30
@@ -18,7 +18,7 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 25
+   "count": 29
   },
   {
    "name": "BBC 英国",
