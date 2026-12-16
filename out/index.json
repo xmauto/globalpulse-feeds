@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T16:30:44.329Z",
+ "generated": "2026-12-16T17:28:31.233Z",
  "feedsTotal": 48,
  "feedsOk": 47,
  "counts": {
@@ -18,13 +18,13 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 31
+   "count": 27
   },
   {
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 27
+   "count": 25
   },
   {
    "name": "Sky News",
