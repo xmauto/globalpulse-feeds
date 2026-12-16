@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T08:50:10.746Z",
+ "generated": "2026-12-16T09:45:32.439Z",
  "feedsTotal": 48,
  "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 344,
-  "tech": 126,
+  "business": 345,
+  "tech": 128,
   "science": 110,
   "movie": 30
  },
@@ -36,7 +36,7 @@
    "name": "DW 德国之声",
    "category": "world",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "name": "NYT 国际",
@@ -265,7 +265,7 @@
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 15
+   "count": 17
   },
   {
    "name": "量子位",
