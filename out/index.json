@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T08:45:17.605Z",
+ "generated": "2026-12-17T09:41:53.019Z",
  "feedsTotal": 48,
- "feedsOk": 47,
+ "feedsOk": 46,
  "counts": {
   "world": 400,
   "business": 345,
@@ -18,7 +18,7 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 33
+   "count": 32
   },
   {
    "name": "BBC 英国",
@@ -227,8 +227,9 @@
   {
    "name": "France 24",
    "category": "world",
-   "ok": true,
-   "count": 24
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 403"
   },
   {
    "name": "CBC 国际",
