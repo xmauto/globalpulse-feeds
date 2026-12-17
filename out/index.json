@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T02:40:00.183Z",
+ "generated": "2026-12-17T03:34:04.950Z",
  "feedsTotal": 48,
- "feedsOk": 46,
+ "feedsOk": 47,
  "counts": {
   "world": 400,
   "business": 345,
@@ -221,9 +221,8 @@
   {
    "name": "Euronews",
    "category": "world",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 406"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "France 24",
