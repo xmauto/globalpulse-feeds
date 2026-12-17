@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-16T23:58:57.421Z",
+ "generated": "2026-12-17T00:55:19.404Z",
  "feedsTotal": 48,
- "feedsOk": 47,
+ "feedsOk": 46,
  "counts": {
   "world": 400,
   "business": 345,
-  "tech": 130,
-  "science": 110,
+  "tech": 111,
+  "science": 109,
   "movie": 30
  },
  "resolveDebug": [],
@@ -264,8 +264,9 @@
   {
    "name": "钛媒体",
    "category": "tech",
-   "ok": true,
-   "count": 19
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 502"
   },
   {
    "name": "量子位",
