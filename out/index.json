@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-17T10:37:37.521Z",
+ "generated": "2026-12-17T11:30:27.411Z",
  "feedsTotal": 48,
  "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 345,
-  "tech": 129,
+  "business": 344,
+  "tech": 128,
   "science": 109,
   "movie": 30
  },
@@ -24,7 +24,7 @@
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "name": "Sky News",
@@ -265,7 +265,7 @@
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "name": "量子位",
