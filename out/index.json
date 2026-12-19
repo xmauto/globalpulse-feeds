@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-18T23:31:33.992Z",
+ "generated": "2026-12-19T04:18:35.690Z",
  "feedsTotal": 48,
- "feedsOk": 47,
+ "feedsOk": 45,
  "counts": {
   "world": 400,
   "business": 348,
-  "tech": 128,
-  "science": 114,
+  "tech": 119,
+  "science": 115,
   "movie": 30
  },
  "resolveDebug": [],
@@ -221,8 +221,9 @@
   {
    "name": "Euronews",
    "category": "world",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 406"
   },
   {
    "name": "France 24",
@@ -259,19 +260,20 @@
    "category": "tech",
    "ok": false,
    "count": 0,
-   "error": "HTTP 403"
+   "error": "fetch failed"
   },
   {
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "name": "量子位",
    "category": "tech",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
   },
   {
    "name": "InfoQ 中文",
