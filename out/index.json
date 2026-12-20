@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-19T22:50:48.673Z",
+ "generated": "2026-12-20T01:44:09.947Z",
  "feedsTotal": 48,
  "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 347,
+  "business": 348,
   "tech": 127,
   "science": 113,
   "movie": 30
@@ -216,7 +216,7 @@
    "name": "独立报",
    "category": "world",
    "ok": true,
-   "count": 28
+   "count": 30
   },
   {
    "name": "Euronews",
