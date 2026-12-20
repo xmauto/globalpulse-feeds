@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T07:43:04.702Z",
+ "generated": "2026-12-20T14:08:55.711Z",
  "feedsTotal": 48,
  "feedsOk": 47,
  "counts": {
@@ -18,13 +18,13 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 26
+   "count": 35
   },
   {
    "name": "Sky News",
@@ -36,7 +36,7 @@
    "name": "DW 德国之声",
    "category": "world",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "name": "NYT 国际",
@@ -216,7 +216,7 @@
    "name": "独立报",
    "category": "world",
    "ok": true,
-   "count": 29
+   "count": 33
   },
   {
    "name": "Euronews",
