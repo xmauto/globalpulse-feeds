@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T15:35:37.074Z",
+ "generated": "2026-12-23T21:07:38.476Z",
  "feedsTotal": 48,
- "feedsOk": 47,
+ "feedsOk": 46,
  "counts": {
   "world": 400,
   "business": 348,
@@ -18,13 +18,13 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 28
+   "count": 32
   },
   {
    "name": "Sky News",
@@ -221,8 +221,9 @@
   {
    "name": "Euronews",
    "category": "world",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 406"
   },
   {
    "name": "France 24",
