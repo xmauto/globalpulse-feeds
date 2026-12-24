@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-24T08:26:10.016Z",
+ "generated": "2026-12-24T15:52:05.903Z",
  "feedsTotal": 48,
- "feedsOk": 46,
+ "feedsOk": 47,
  "counts": {
   "world": 400,
   "business": 348,
-  "tech": 129,
-  "science": 113,
+  "tech": 131,
+  "science": 116,
   "movie": 30
  },
  "resolveDebug": [],
@@ -18,13 +18,13 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 29
+   "count": 31
   },
   {
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 22
+   "count": 24
   },
   {
    "name": "Sky News",
@@ -265,7 +265,7 @@
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "name": "量子位",
@@ -282,9 +282,8 @@
   {
    "name": "中国工控网",
    "category": "tech",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "华尔街见闻",
