@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-25T08:42:23.909Z",
+ "generated": "2026-12-25T16:18:50.354Z",
  "feedsTotal": 48,
- "feedsOk": 47,
+ "feedsOk": 46,
  "counts": {
   "world": 400,
-  "business": 348,
-  "tech": 126,
-  "science": 115,
+  "business": 347,
+  "tech": 130,
+  "science": 75,
   "movie": 30
  },
  "resolveDebug": [],
@@ -18,13 +18,13 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 32
+   "count": 26
   },
   {
    "name": "Sky News",
@@ -36,7 +36,7 @@
    "name": "DW 德国之声",
    "category": "world",
    "ok": true,
-   "count": 11
+   "count": 13
   },
   {
    "name": "NYT 国际",
@@ -203,8 +203,9 @@
   {
    "name": "Nature",
    "category": "science",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 503"
   },
   {
    "name": "Science Daily",
@@ -265,7 +266,7 @@
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 15
+   "count": 19
   },
   {
    "name": "量子位",
