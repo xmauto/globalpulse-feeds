@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-27T02:45:14.318Z",
+ "generated": "2026-12-27T09:54:24.930Z",
  "feedsTotal": 48,
  "feedsOk": 46,
  "counts": {
   "world": 400,
   "business": 336,
-  "tech": 127,
+  "tech": 126,
   "science": 75,
   "movie": 30
  },
@@ -18,13 +18,13 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "name": "Sky News",
@@ -217,7 +217,7 @@
    "name": "独立报",
    "category": "world",
    "ok": true,
-   "count": 24
+   "count": 30
   },
   {
    "name": "Euronews",
@@ -266,7 +266,7 @@
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "name": "量子位",
