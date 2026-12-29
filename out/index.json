@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-29T10:32:22.050Z",
+ "generated": "2026-12-29T18:35:55.987Z",
  "feedsTotal": 48,
- "feedsOk": 46,
+ "feedsOk": 47,
  "counts": {
   "world": 400,
   "business": 345,
   "tech": 128,
-  "science": 76,
+  "science": 116,
   "movie": 30
  },
  "resolveDebug": [],
@@ -18,13 +18,13 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 24
+   "count": 27
   },
   {
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 25
+   "count": 27
   },
   {
    "name": "Sky News",
@@ -203,9 +203,8 @@
   {
    "name": "Nature",
    "category": "science",
-   "ok": false,
-   "count": 0,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "Science Daily",
