@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-31T02:15:55.422Z",
+ "generated": "2026-12-31T09:44:31.881Z",
  "feedsTotal": 48,
  "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 348,
-  "tech": 129,
-  "science": 116,
+  "business": 347,
+  "tech": 161,
+  "science": 117,
   "movie": 30
  },
  "resolveDebug": [],
@@ -18,13 +18,13 @@
    "name": "BBC 国际",
    "category": "world",
    "ok": true,
-   "count": 27
+   "count": 30
   },
   {
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 26
+   "count": 24
   },
   {
    "name": "Sky News",
@@ -36,7 +36,7 @@
    "name": "DW 德国之声",
    "category": "world",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "name": "NYT 国际",
@@ -221,8 +221,9 @@
   {
    "name": "Euronews",
    "category": "world",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "HTTP 406"
   },
   {
    "name": "France 24",
@@ -257,15 +258,14 @@
   {
    "name": "极客公园",
    "category": "tech",
-   "ok": false,
-   "count": 0,
-   "error": "This operation was aborted"
+   "ok": true,
+   "count": 30
   },
   {
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 18
+   "count": 20
   },
   {
    "name": "量子位",
