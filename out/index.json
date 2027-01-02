@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-02T01:27:52.783Z",
+ "generated": "2027-01-02T08:20:52.822Z",
  "feedsTotal": 48,
  "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 337,
-  "tech": 148,
-  "science": 119,
+  "business": 343,
+  "tech": 158,
+  "science": 118,
   "movie": 30
  },
  "resolveDebug": [],
@@ -24,7 +24,7 @@
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 27
+   "count": 30
   },
   {
    "name": "Sky News",
@@ -36,7 +36,7 @@
    "name": "DW 德国之声",
    "category": "world",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "name": "NYT 国际",
@@ -168,7 +168,7 @@
    "name": "彭博市场",
    "category": "business",
    "ok": true,
-   "count": 10
+   "count": 16
   },
   {
    "name": "TechCrunch",
@@ -216,7 +216,7 @@
    "name": "独立报",
    "category": "world",
    "ok": true,
-   "count": 39
+   "count": 37
   },
   {
    "name": "Euronews",
@@ -264,14 +264,13 @@
    "name": "钛媒体",
    "category": "tech",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "name": "量子位",
    "category": "tech",
-   "ok": false,
-   "count": 0,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "InfoQ 中文",
@@ -282,8 +281,9 @@
   {
    "name": "中国工控网",
    "category": "tech",
-   "ok": true,
-   "count": 40
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
   },
   {
    "name": "华尔街见闻",
