@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T20:17:34.488Z",
+ "generated": "2027-01-02T01:27:52.783Z",
  "feedsTotal": 48,
- "feedsOk": 48,
+ "feedsOk": 47,
  "counts": {
   "world": 400,
-  "business": 344,
-  "tech": 158,
-  "science": 118,
+  "business": 337,
+  "tech": 148,
+  "science": 119,
   "movie": 30
  },
  "resolveDebug": [],
@@ -24,7 +24,7 @@
    "name": "BBC 英国",
    "category": "world",
    "ok": true,
-   "count": 26
+   "count": 27
   },
   {
    "name": "Sky News",
@@ -168,7 +168,7 @@
    "name": "彭博市场",
    "category": "business",
    "ok": true,
-   "count": 17
+   "count": 10
   },
   {
    "name": "TechCrunch",
@@ -216,7 +216,7 @@
    "name": "独立报",
    "category": "world",
    "ok": true,
-   "count": 40
+   "count": 39
   },
   {
    "name": "Euronews",
@@ -269,8 +269,9 @@
   {
    "name": "量子位",
    "category": "tech",
-   "ok": true,
-   "count": 10
+   "ok": false,
+   "count": 0,
+   "error": "fetch failed"
   },
   {
    "name": "InfoQ 中文",
